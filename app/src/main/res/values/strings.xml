@@ -28,7 +28,36 @@
     <string name="tab">tab</string>
     <string name="account">Account</string>
     <string name="favourite">Favourite</string>
+    <string name="wish_list">Wish list</string>
     <string name="cart">Cart</string>
     <string name="explor">Explore</string>
     <string name="shop">Shop</string>
+    <string name="item_image">item image</string>
+    <string name="item_add_in_cart">Add in cart</string>
+    <string name="notification">notification</string>
+    <string name="lo">To create an infinite scroll page like Amazon or Flipkart in an Android app, you can follow these general steps:\n\nSet up your project: Create a new Android project in your preferred IDE (such as Android Studio) and set up the necessary dependencies.\n\nDesign the layout: Design the layout for your product list item and the main activity or fragment that will display the products. You can use a RecyclerView to display the list of products.\n\nImplement RecyclerView: Set up a RecyclerView in your layout file and create a custom adapter that extends RecyclerView.Adapter. This adapter will be responsible for binding your product data to the RecyclerView.\n\nLoad initial data: In your activity or fragment, load the initial set of products from your data source (e.g., API, local database, etc.). Populate the RecyclerView with this data by setting it in your adapter.\n\nImplement endless scrolling: To achieve infinite scrolling, you need to detect when the user has reached the end of the list and load more data dynamically. This can be done by implementing a RecyclerView.OnScrollListener and overriding the onScrolled method. In this method, check if the last visible item is close to the total number of items, and if so, trigger a data load for the next set of products.\n\nLoad more data: When the user reaches the end of the list, you can make an API call or fetch more data from your data source. Update your data set and notify the adapter about the new data so that it can be displayed.\n\nAdd loading indicators: To provide feedback to the user while loading more data, you can add a loading indicator at the bottom of the list. This indicator can be a progress bar or a loading spinner. Display it while fetching the next set of products and hide it when the data is loaded.\n\nOptional: Implement pagination or caching: To optimize the loading process and improve user experience, you can consider implementing pagination or caching mechanisms. Pagination can help load data in smaller chunks, while caching can store previously loaded data to avoid redundant requests.\n\nRemember, the implementation details may vary based on your specific requirements and the libraries you choose to use. The above steps provide a general guideline to help you get started with creating an infinite scroll page like Amazon or Flipkart in Android.</string>
+    <string name="search">Search groceries, vegetables</string>
+    <string name="clear_search_text">clear search text</string>
+    <string name="search_button">search button</string>
+    <string name="slider_image">slider image</string>
+    <string name="see_more">See all.</string>
+    <string name="img_explore">img Explore</string>
+    <string name="your_favourite_list">Your Favourite List</string>
+    <string name="recommended_for_you">Recommended for you</string>
+    <string name="remove_cart_button">remove cart button</string>
+    <string name="add_button">add button</string>
+    <string name="minus_button">minus button</string>
+    <string name="your_cart">My Cart</string>
+    <string name="no_item_in_cart">You don\'t have any items in your cart.</string>
+    <string name="my_address">My Address</string>
+    <string name="address">House No: 23\nVillage: Earki Deo \nDis: Aurangabad (Bihar)\nPin-Code: 824202\nContact No: +91 7079021394</string>
+    <string name="arrow">arrow</string>
+    <string name="logout">LogOut</string>
+    <string name="hintSearchMess">Search</string>
+    <string name="sub">sub</string>
+    <string name="add">add</string>
+    <string name="price">&lt;s>₹%1$s&lt;/s> &lt;b>₹%2$s&lt;/b></string>
+    <string name="discount">%1$d%% Off</string>
+
+
 </resources>

@@ -42,7 +42,6 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
-                android:background="#fffbfe"
                 android:hint="@string/login_with_phone_no">
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/eTxtPhoneNo"
@@ -79,7 +78,6 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
                 android:hint="@string/enter_otp"
-                android:background="#fffbfe"
                 tools:visibility="gone">
 
                 <com.google.android.material.textfield.TextInputEditText

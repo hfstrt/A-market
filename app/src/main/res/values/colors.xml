@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
+    <color name="colorPrimary">#1AB641</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="green">#1AB65B</color>
+    <color name="yellow">#FFAA00</color>
+    <color name="light_blue">#E9F5FD</color>
+    <color name="deep_light_blue">#BBB6E7</color>
+    <color name="light_pink">#F8D6E8</color>
+    <color name="light_yellow">#F8F1E5</color>
+    <color name="light_green">#E7F6DD</color>
+    <color name="love">#D51525</color>
+
     <color name="common_google_signin_btn_text_dark">#FFFFFF</color>
     <color name="common_google_signin_btn_text_light">#000000</color>
 

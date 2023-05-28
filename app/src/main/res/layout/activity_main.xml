@@ -13,24 +13,24 @@
         app:layout_constraintBottom_toTopOf="@+id/tab_layout"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"/>
+        app:layout_constraintTop_toTopOf="parent" />
 
     <com.google.android.material.tabs.TabLayout
         android:id="@+id/tab_layout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:elevation="1dp"
         android:background="@android:color/transparent"
         android:contentDescription="@string/tab"
+        android:elevation="1dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:tabGravity="fill"
-        app:tabIndicatorFullWidth ="true"
-        app:tabIndicatorHeight="2dp"
-        app:tabIndicatorColor="@color/green"
-        app:tabMode="fixed"
         app:tabIconTint="@color/black"
+        app:tabIndicatorColor="@color/green"
+        app:tabIndicatorFullWidth ="false"
+        app:tabIndicatorHeight="4dp"
+        app:tabMode="fixed"
         app:tabSelectedTextColor="@color/green" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

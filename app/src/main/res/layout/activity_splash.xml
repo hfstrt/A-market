@@ -13,7 +13,7 @@
         android:layout_height="wrap_content"
         android:layout_alignParentEnd="true"
         android:layout_centerVertical="true"
-        android:layout_toEndOf="@id/animationView"
+        android:layout_toEndOf="@id/emptyAnimationView"
         android:fontFamily="@font/cherry_cream_soda"
         android:gravity="center|start"
         android:padding="5dp"
@@ -29,7 +29,7 @@
         android:layout_below="@id/txtAppName"
         android:layout_alignEnd="@+id/txtAppName"
         android:layout_alignParentEnd="true"
-        android:layout_toEndOf="@id/animationView"
+        android:layout_toEndOf="@id/emptyAnimationView"
         android:fontFamily="@font/wallpoet"
         android:gravity="center|start"
         android:padding="5dp"
@@ -37,7 +37,7 @@
         android:textColor="@color/white" />
 
     <com.airbnb.lottie.LottieAnimationView
-        android:id="@+id/animationView"
+        android:id="@+id/emptyAnimationView"
         android:layout_width="150dp"
         android:layout_height="150dp"
         android:layout_centerVertical="true"

@@ -6,17 +6,24 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import com.a_market.a_market.R
+import com.a_market.a_market.adapter.AccountAdapter
 import com.a_market.a_market.databinding.FragmentAccountBinding
 
 class AccountFragment : Fragment() {
    private var _binding:FragmentAccountBinding?=null
     private val binding get() = _binding!!
+    private val settingList = listOf("My Orders","Promo Code","Help","About")
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?
     ): View {
        _binding = FragmentAccountBinding.inflate(layoutInflater,container,false)
         return binding.root
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        binding.rcMyAccount.adapter = AccountAdapter(settingList)
     }
 
     override fun onDestroy() {

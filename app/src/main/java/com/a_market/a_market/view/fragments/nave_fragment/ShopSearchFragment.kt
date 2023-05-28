@@ -1,11 +1,10 @@
-package com.a_market.a_market.view.fragments.shop
+package com.a_market.a_market.view.fragments.nave_fragment
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
-import com.a_market.a_market.R
 import com.a_market.a_market.databinding.FragmentShopSearchBinding
 
 class ShopSearchFragment : Fragment() {

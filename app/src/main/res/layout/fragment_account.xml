@@ -1,14 +1,182 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/account_bg"
     tools:context=".view.fragments.main.AccountFragment">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/light_blue"
+        android:fitsSystemWindows="true">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/collapsingToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fitsSystemWindows="true"
+            app:contentInsetStart="?attr/colorPrimary"
+            app:layout_scrollFlags="enterAlways">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center|start"
+                android:padding="10dp">
+
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/editAnimationView"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    app:lottie_autoPlay="true"
+                    android:layout_alignParentEnd="true"
+                    app:lottie_fileName="edit_pen.json"
+                    app:lottie_loop="false" />
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/profileAnimationView"
+                    android:layout_width="130dp"
+                    android:layout_height="130dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="@drawable/dot_icon"
+                    android:backgroundTint="@color/light_yellow"
+                    android:tint="@color/white"
+                    app:lottie_autoPlay="true"
+                    app:lottie_fileName="male.json"
+                    app:lottie_loop="false" />
+
+                <TextView
+                    android:id="@+id/txtUserName"
+                    style="@style/textStyle_20sp_bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="18dp"
+                    android:layout_marginTop="10dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:layout_toStartOf="@id/editAnimationView"
+                    android:layout_toEndOf="@id/profileAnimationView"
+                    android:text="Ankit Kumar" />
+
+                <TextView
+                    android:id="@+id/txtUserPhNo"
+                    style="@style/textStyle_18sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/txtUserName"
+                    android:layout_marginStart="18dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:layout_toEndOf="@id/profileAnimationView"
+                    android:text="+91 7079021394" />
+
+                <TextView
+                    android:id="@+id/txtUserEmail"
+                    style="@style/textStyle_18sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/txtUserPhNo"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:layout_marginStart="18dp"
+                    android:layout_toEndOf="@id/profileAnimationView"
+                    android:text="ankitk31r@gmail.com" />
+            </RelativeLayout>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
 
-</FrameLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                app:cardBackgroundColor="@color/light_green"
+                app:cardCornerRadius="15dp"
+                app:cardElevation="2dp">
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/addressAnimationView"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="15dp"
+                    android:tint="@color/white"
+                    app:lottie_autoPlay="true"
+                    app:lottie_fileName="address.json"
+                    app:lottie_loop="false" />
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="10dp">
+                    <com.airbnb.lottie.LottieAnimationView
+                        android:id="@+id/editAddressAnimationView"
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        app:lottie_autoPlay="true"
+                        android:layout_alignParentEnd="true"
+                        app:lottie_fileName="edit_pen.json"
+                        app:lottie_loop="false" />
+                    <TextView
+                        android:id="@+id/txtMyAddress"
+                        style="@style/textStyle_20sp_bold"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/my_address"
+                        android:layout_toStartOf="@id/editAddressAnimationView"
+                        android:gravity="center"/>
+                    <TextView
+                        android:id="@+id/txtName"
+                        style="@style/textStyle_20sp_bold"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ankit Kumar"
+                        android:layout_below="@id/txtMyAddress" />
+                    <TextView
+                        android:id="@+id/txtAddress"
+                        style="@style/textStyle_18sp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/address"
+                        android:layout_below="@id/txtName" />
+
+
+                </RelativeLayout>
+
+            </androidx.cardview.widget.CardView>
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/rcMyAccount"
+                android:orientation="vertical"
+
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="250dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/green"
+                android:text="@string/logout"
+                android:layout_marginTop="20dp"
+                android:layout_gravity="center" />
+
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

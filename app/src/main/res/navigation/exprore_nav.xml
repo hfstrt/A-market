@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/exprore_nav"
+    app:startDestination="@id/exploreItemFragment">
+
+    <fragment
+        android:id="@+id/exploreItemFragment"
+        android:name="com.a_market.a_market.view.fragments.nave_fragment.ExploreItemFragment"
+        android:label="fragment_explore_item"
+        tools:layout="@layout/fragment_explore_item" >
+        <action
+            android:id="@+id/action_exploreItemFragment_to_shopSearchFragment2"
+            app:destination="@id/shopSearchFragment2" />
+    </fragment>
+    <fragment
+        android:id="@+id/shopSearchFragment2"
+        android:name="com.a_market.a_market.view.fragments.nave_fragment.ShopSearchFragment"
+        android:label="fragment_shop_search"
+        tools:layout="@layout/fragment_shop_search" />
+</navigation>

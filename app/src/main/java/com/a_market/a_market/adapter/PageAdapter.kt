@@ -9,28 +9,24 @@ class PageAdapter(fragmentActivity: FragmentActivity) : FragmentStateAdapter(fra
     private val fragments = mutableListOf<Fragment>()
     private val titles = mutableListOf<String>()
     private val icon = mutableListOf<Drawable>()
+    private val statusColor = mutableListOf<Int>()
 
-    override fun getItemCount(): Int {
-        return fragments.size
-    }
+    override fun getItemCount(): Int = fragments.size
 
-    override fun createFragment(position: Int): Fragment {
-        return fragments[position]
-    }
+    override fun createFragment(position: Int): Fragment =  fragments[position]
 
-    fun addFragment(fragment: Fragment, title: String? = "", i: Drawable?) {
+    fun addFragment(fragment: Fragment, title: String? = "", i: Drawable?, color: Int) {
         fragments.add(fragment)
         if (!title.isNullOrEmpty()) titles.add(title)
         icon.add(i!!)
+        statusColor.add(color)
     }
 
-    fun getTitle(position: Int): String {
-        return titles[position]
-    }
+    fun getTitle(position: Int): String = titles[position]
 
-    fun getIcon(position: Int): Drawable {
-        return icon[position]
-    }
+    fun getIcon(position: Int): Drawable = icon[position]
+
+    fun getStatusColor(position: Int): Int = statusColor[position]
 
 
 }

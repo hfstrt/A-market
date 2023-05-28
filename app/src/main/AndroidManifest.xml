@@ -13,9 +13,12 @@
         android:theme="@style/Theme.AMarket"
         tools:targetApi="31">
         <activity
-            android:name=".view.activitys.IntroActivity"
-            android:theme="@style/Theme.AMarket.Intro"
+            android:name=".view.activitys.pageHolder.PageHolderActivity"
             android:exported="false" />
+        <activity
+            android:name=".view.activitys.IntroActivity"
+            android:exported="false"
+            android:theme="@style/Theme.AMarket.Intro" />
         <activity
             android:name=".view.activitys.SplashActivity"
             android:exported="true"

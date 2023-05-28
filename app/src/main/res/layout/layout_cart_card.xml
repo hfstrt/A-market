@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:layout_marginTop="5dp">
+
+
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/light_blue"
+        android:padding="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imgItem"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerVertical="true"
+            android:layout_alignParentStart="true"
+            android:contentDescription="@string/item_image"
+            android:src="@drawable/ic_carrot" />
+
+
+        <TextView
+            android:id="@+id/txtItemName"
+            style="@style/textStyle_18sp_bold"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="5dp"
+            android:layout_toEndOf="@id/imgItem"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxLines="1"
+            android:padding="0dp"
+            android:scrollbars="horizontal"
+            android:text="@string/appbar_scrolling_view_behavior" />
+
+        <TextView
+            android:id="@+id/txtItemQuantity"
+            style="@style/textStyle_16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtItemName"
+            android:layout_marginStart="8dp"
+            android:layout_toStartOf="@id/txtItemPrice"
+            android:layout_marginEnd="5dp"
+            android:layout_toEndOf="@id/imgItem"
+            android:text="@string/app_name" />
+
+        <TextView
+            android:id="@+id/txtItemPrice"
+            style="@style/textStyle_20sp_bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtItemName"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="5dp"
+            android:layout_alignParentEnd="true"
+            android:drawablePadding="3dp"
+            android:text="@string/app_name"
+            app:drawableStartCompat="@drawable/ic_rupee" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgItem"
+            android:layout_below="@id/txtItemPrice"
+            android:gravity="center|start"
+            android:layout_toStartOf="@id/btnDeleteCart"
+            android:layout_marginStart="16dp">
+
+
+            <ImageButton
+                android:id="@+id/btnSub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/light_blue"
+                app:srcCompat="@drawable/ic_sub"
+                android:contentDescription="@string/minus_button"/>
+
+            <TextView
+                style="@style/textStyle_20sp_bold"
+                android:id="@+id/txtOderQuantity"
+                android:minWidth="55dp"
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1" />
+
+            <ImageButton
+                android:id="@+id/btnAdd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/light_blue"
+                app:srcCompat="@drawable/ic_add"
+                android:contentDescription="@string/add_button"/>
+
+        </LinearLayout>
+        <ImageButton
+            android:id="@+id/btnDeleteCart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/light_blue"
+            app:srcCompat="@drawable/ic_delete"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@id/txtItemPrice"
+            android:contentDescription="@string/remove_cart_button"/>
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/green"
+        android:layout_marginTop="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/relativeLayout2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
